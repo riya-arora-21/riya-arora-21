@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**riya-arora-21/riya-arora-21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Riya Arora! 👋
 
-Here are some ideas to get you started:
+### Aspiring Data Analyst | Turning Data into Insights
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm passionate about Data Analytics and using data to uncover meaningful insights, identify trends, and support better business decisions.
+
+## 💻 Technical Skills
+
+- **Programming:** Python
+- **Data Analysis:** Pandas, NumPy
+- **Database:** SQL
+- **Visualization:** Power BI, Excel
+- **Other Skills:** Data Cleaning, Exploratory Data Analysis
+
+## 📊 What You'll Find Here
+
+- Data Analytics Projects
+- Python & SQL Practice
+- Excel Dashboards
+- Power BI Reports
+- Data Visualization Projects
+
+## 🌱 Currently Learning
+
+- Advanced SQL
+- Data Visualization Techniques
+- Real-world Data Analytics Projects
+
+## 🎯 My Career Goal
+
+To grow as a Data Analyst by continuously learning, solving real-world problems, and transforming raw data into actionable insights.
+
+## 🤝 Let's Connect
+
+- LinkedIn: (https://www.linkedin.com/in/riya-arora-3264b03a0/)
+
+---
+
+⭐ Thanks for visiting my profile!
