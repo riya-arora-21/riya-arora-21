@@ -35,7 +35,7 @@ To grow as a Data Analyst by continuously learning, solving real-world problems,
 
 ## 🤝 Let's Connect
 
-- LinkedIn: (https://www.linkedin.com/in/riya-arora-3264b03a0/)
+- LinkedIn: (www.linkedin.com/in/riya-arora-3264b03a0)
 
 ---
 
